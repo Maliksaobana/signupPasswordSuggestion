@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/brands.min.css">
+    <title>Password generator</title>
+</head>
+<body>
+    <section >
+        <div class="container">
+            <header>
+                <h1>sign up</h1>
+            </header>
+            <div class="content">
+                <form>
+                    <div class="othermethod">
+                        <p><i class="fa-brands fa-google"></i>google</p>
+                        <p><i class="fa-brands fa-facebook"></i>facebook</p>
+                        <p><i class="fa-brands fa-github"></i>github</p>
+                        <p><i class="fa-brands fa-discord"></i>discord</p>
+                    </div>
+                    <div class="or">
+                        <p>or</p>
+                    </div>
+                    <div class="login">
+                        <input type="text" placeholder="enter name" required>
+                        <input type="email" placeholder="enter email" required>
+                        <input type="text" placeholder="enter password" required maxlength="14" id="password">
+                        <!-- <div class="use">
+                            <p id="suggest">use password</p>
+                            <div class="choose">
+                                <i class="fa-solid fa-close"></i>
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                        </div> -->
+                        <input type="text" placeholder="confirm password" required id="confirm">
+                    </div>
+
+                    <div class="note">
+                        <div class="check">
+                        <input type="checkbox" name="" id="">
+                        <p>remember me</p>
+                        </div>
+                        <div class="suggest">
+                            <a href="#" id="show-available">suggest password</a>
+                        </div>
+                    </div>
+
+                    <div class="btn">
+                        <button id="btn">submit</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <dialog>
+        <div class="dialogueBox">
+            <div class="headerbox">
+                <h4>use strong password</h4>
+            </div>
+            <div class="showPasSword">
+                <p class="passWordshow">this is where the password goes</p>
+            </div>
+            <div class="diaform">
+                <form method="dialog">
+                    <div class="difbtn">
+                        <button class="fa-check">confirm</button>
+                        <button class="fa-close">cancel</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </dialog>
+    <script src="script.js"></script>
+</body>
+</html>
